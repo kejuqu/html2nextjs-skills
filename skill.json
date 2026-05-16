@@ -1,0 +1,30 @@
+{
+  "name": "html2react",
+  "displayName": "HTML to React Factory",
+  "description": "Transform HTML and design templates into production-grade React applications using Next.js 16, Tailwind CSS v4, shadcn/ui, Turborepo, and enterprise tooling (rspack, sentry, zustand, react-hook-form, zod).",
+  "version": "1.0.0",
+  "author": "html2react",
+  "license": "MIT",
+  "homepage": "https://github.com/html2react/html2react-skill",
+  "repository": "https://github.com/html2react/html2react-skill",
+  "keywords": [
+    "html",
+    "react",
+    "nextjs",
+    "tailwindcss",
+    "shadcn",
+    "turborepo",
+    "component-generator",
+    "i18n",
+    "factory"
+  ],
+  "platforms": [
+    "claude",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "kiro",
+    "roocode",
+    "codex"
+  ]
+}

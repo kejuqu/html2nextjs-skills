@@ -1,0 +1,11 @@
+{
+  "name": "html2react",
+  "description": "HTML to React Application Factory. Converts HTML/templates into production-grade Next.js 16 applications with Turborepo monorepo, Tailwind CSS v4, shadcn/ui (isolated package), react-hook-form, zod, zustand, rspack, and sentry. Supports component extraction, i18n multi-language, and Vercel code conventions. Actions: convert, generate, scaffold, build, migrate, refactor HTML to React.",
+  "version": "1.0.0",
+  "author": {
+    "name": "html2react"
+  },
+  "license": "MIT",
+  "keywords": ["html", "react", "nextjs", "tailwindcss", "shadcn", "turborepo", "component", "i18n", "factory", "generator"],
+  "skills": ["./.claude/skills/html2react"]
+}
